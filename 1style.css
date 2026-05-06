@@ -1,0 +1,35 @@
+.container div {
+  background-color: #13fa87;
+  color: hsl(0, 85%, 47%);
+  padding: 10px;
+  font-size: 30px;
+  text-align: cent
+
+}
+
+
+.container {
+  display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+  background-color: dodgerblue;
+  padding: 5px;
+  gap: 5px;
+/* grid-template-rows:  80px 200px  ; */
+row-gap: 20px;
+column-gap: 10px;
+grid-column: ;
+}
+
+.c1{
+
+    grid-column: 1 / span 2;
+}
+
+.c4{
+    grid-column: 2 / span 2 ;
+}
+.c5{
+     grid-row: 3/ span 2;
+}
+
+

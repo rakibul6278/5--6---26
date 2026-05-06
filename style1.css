@@ -1,0 +1,36 @@
+.parent div {
+  background-color: hsl(123, 96%, 53%);
+  color: hsl(0, 85%, 47%);
+  padding: 10px;
+  font-size: 30px;
+  text-align: center
+  border: 1px solid green;
+   }
+
+
+.parent{
+    display: grid;
+grid-template-columns: repeat(6, 1fr);
+gap: 5px;
+padding: 5px;
+ border: 1px solid #671ddd;
+ border-radius: 5px;
+}
+
+.header{
+    grid-column: 1/span 6;
+text-align: center;
+}
+.left{
+    grid-row:2/ span 2;
+}
+.main{
+    grid-column: 2/ span 4;
+    grid-row: 2/span 2;
+    text-align: center;
+}
+.footer{
+     grid-column: 1/span 6;
+     text-align: center;
+}
+
